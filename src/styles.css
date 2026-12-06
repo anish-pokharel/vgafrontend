@@ -1,0 +1,5 @@
+body{background:#f4f6fb}
+.sidebar{width:240px;min-height:100vh;background:#14213d;color:#fff}
+.sidebar a{color:#cbd5e1;text-decoration:none;display:block;padding:.6rem 1.2rem;border-left:3px solid transparent}
+.sidebar a.active,.sidebar a:hover{background:#1f2f57;color:#fff;border-left-color:#fca311}
+[data-bs-theme=dark] body{background:#0f172a}
